@@ -1,7 +1,7 @@
 # Moonlamp Privacy Policy
 
-**Effective date:** 2026-10-20
-**Version:** 1.0
+**Effective date:** 2026-11-19
+**Version:** 1.1
 
 Moonlamp ("the App") is a screen night light and sleep sound app for iPhone. This policy explains how the App handles your information. Please read it before you use the App; by continuing to use it you acknowledge that you have understood this policy.
 
@@ -48,10 +48,11 @@ The App registers the URL scheme `moonlamp://light`, used only so that the Lock 
 
 ## 4. In-app purchase and offer codes
 
-Pro is a **one-time purchase** (a non-consumable in-app purchase). There is no subscription.
+Pro is available as a **weekly subscription, a yearly subscription, or a one-time purchase** (auto-renewable subscriptions and a non-consumable in-app purchase).
 
 - Pricing, payment, receipts, and refunds are handled entirely by **Apple** through the App Store. **We neither receive nor store your payment method, order number, Apple ID, or purchase records.**
-- The App asks the system's StoreKit once whether this Apple account already owns the purchase, only to decide whether to keep showing the upgrade entry. That check happens between your device and Apple, not through us.
+- Subscription renewal, billing, and cancellation are also managed by Apple; the App does not process or store your payment details.
+- The App asks the system's StoreKit whether this Apple account currently has a Pro entitlement (a lifetime purchase or an active subscription), only to decide whether to keep showing the upgrade entry. That check happens between your device and Apple, not through us.
 - "Restore purchase" opens Apple's own system interface, which re-checks your entitlement on the device.
 - "Redeem Code" opens the offer-code form provided by Apple's system. **The code you enter goes to Apple only; we never see it.**
 - In the **App Privacy** declaration in App Store Connect, the App therefore reports: data is collected, limited to **Purchase History**, for the purpose of **App Functionality**, **not linked to your identity**, and **not used for tracking**.
